@@ -59,7 +59,7 @@
 * 📚 Data Structures and Algorithms (DSA)
 * 🤖 Artificial Intelligence
 * ☕ Java Programming
-* 🗄️ Database Management Systems (DBMS)
+* 🗄️ java script and web development
 * 🌐 Advanced Full-Stack Development
 
 ---
